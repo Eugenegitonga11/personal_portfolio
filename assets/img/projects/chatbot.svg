@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 425" width="640" height="425" role="img">
+  <rect x="0" y="0" width="640" height="425" fill="#08182F"/>
+
+  <rect x="0" y="0" width="640" height="54" fill="#04101F"/>
+  <circle cx="30" cy="27" r="6" fill="#3E92CC"/>
+  <circle cx="52" cy="27" r="6" fill="#3E92CC" opacity=".6"/>
+  <circle cx="74" cy="27" r="6" fill="#3E92CC" opacity=".35"/>
+  <rect x="102" y="14" width="330" height="26" rx="13" fill="#122B47"/>
+  <text x="120" y="32" font-family="'DM Mono','Courier New',monospace" font-size="13" fill="#7FB4DF">urocare.co.ke  ·  AI assistant</text>
+  <rect x="0" y="51" width="640" height="3" fill="#3E92CC" opacity=".25"/>
+  <text x="40" y="106" font-family="Helvetica,Arial,sans-serif" font-size="26" font-weight="800" fill="#FFFFFF">URO-CARE Assistant</text>
+  <text x="40" y="130" font-family="'DM Mono','Courier New',monospace" font-size="12" fill="#3E92CC">RAG · Llama 3.1 · Flask</text>
+  <g>
+    <rect x="40" y="156" width="300" height="60" rx="14" fill="#13314F"/>
+    <rect x="40" y="156" width="5" height="60" rx="2" fill="#3E92CC"/>
+  <rect x="62" y="174" width="244" height="8" rx="4" fill="#BBD7EF" opacity=".7"/>
+  <rect x="62" y="191" width="190" height="8" rx="4" fill="#BBD7EF" opacity=".7"/>
+    <rect x="252" y="232" width="348" height="76" rx="14" fill="#3E92CC"/>
+    <rect x="595" y="232" width="5" height="76" rx="2" fill="#FFFFFF"/>
+  <rect x="272" y="250" width="300" height="8" rx="4" fill="#FFFFFF" opacity=".85"/>
+  <rect x="272" y="267" width="264" height="8" rx="4" fill="#FFFFFF" opacity=".85"/>
+  <rect x="272" y="284" width="208" height="8" rx="4" fill="#FFFFFF" opacity=".85"/>
+    <rect x="40" y="326" width="228" height="58" rx="14" fill="#13314F"/>
+    <rect x="40" y="326" width="5" height="58" rx="2" fill="#3E92CC"/>
+  <rect x="62" y="344" width="176" height="8" rx="4" fill="#BBD7EF" opacity=".7"/>
+  <rect x="62" y="361" width="132" height="8" rx="4" fill="#BBD7EF" opacity=".7"/>
+  </g>
+  <g>
+    <circle cx="322" cy="355" r="7" fill="#3E92CC"/><circle cx="346" cy="355" r="7" fill="#3E92CC" opacity=".6"/><circle cx="370" cy="355" r="7" fill="#3E92CC" opacity=".3"/>
+  </g>
+  <g transform="translate(506,326)">
+    <rect width="94" height="58" rx="14" fill="#25D366"/>
+    <path d="M47 16a13 13 0 00-11 20l-2 7 7-2a13 13 0 105-25z" fill="#FFFFFF"/>
+  </g>
+  <rect x="2" y="2" width="636" height="421" fill="none" stroke="#000" stroke-width="4"/>
+</svg>
